@@ -1,192 +1,29 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Deedy CV/Resume
 % XeLaTeX Template
-% Version 1.0 (5/5/2014)
 %
-% This template has been downloaded from:
-% http://www.LaTeXTemplates.com
-%
-% Original author:
-% Debarghya Das (http://www.debarghyadas.com)
-% With extensive modifications by:
-% Vel (vel@latextemplates.com)
-%
-% License:
-% CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)
-%
-% Important notes:
-% This template needs to be compiled with XeLaTeX.
-%
+% Original author: Debarghya Das
+% License: CC BY-NC-SA 3.0
+% Compiled with XeLaTeX
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\documentclass[a4paper]{deedy-resume} % Use US Letter paper, change to a4paper for A4 
+\documentclass[a4paper]{deedy-resume}
 
 \begin{document}
 
-%----------------------------------------------------------------------------------------
-%	TITLE SECTION
-%----------------------------------------------------------------------------------------
-
-\lastupdated % Print the Last Updated text at the top right
-
-\namesection{Linda}{Petrini}{ % Your name
-\urlstyle{same}\url{https://www.linkedin.com/in/petrinilinda} \\ % Your website, LinkedIn profile or other web address
-\href{mailto:linda.petrini@student.uva.nl}{linda.petrini@student.uva.nl} | +31 06.11800.736 % Your contact information
+\namesection{Linda}{Petrini}{
+AI safety evaluation, alignment, loss-of-control risks\\
+\href{mailto:lindapetrini@gmail.com}{lindapetrini@gmail.com} | +39 3516650672 |
+\href{https://www.linkedin.com/in/petrinilinda}{LinkedIn} |
+\href{https://scholar.google.com/citations?user=Linda\%20Petrini}{Scholar} |
+\href{https://github.com/LindaPetrini}{GitHub}
 }
 
 %----------------------------------------------------------------------------------------
 %	LEFT COLUMN
 %----------------------------------------------------------------------------------------
 
-\begin{minipage}[t]{0.33\textwidth} % The left column takes up 33% of the text width of the page
-
-%------------------------------------------------
-% Education
-%------------------------------------------------
-
-%\section{Education} 
-%
-%\subsection{Cornell University}
-%
-%\descript{MEng in Computer Science}
-%\location{Expected Dec 2014 | Ithaca, NY \\ Cum. GPA: N/A}
-%
-%\sectionspace % Some whitespace after the section
-%
-%\descript{BS in Computer Science}
-%\location{Expected May 2014 | Ithaca, NY}
-%Conc. in Software Engineering \\
-%College of Engineering \\
-%Dean's List (All Semesters) \\
-%\location{ Cum. GPA: 3.92 / 4.0 \\
-%Major GPA: 3.94 / 4.0}
-%
-%\sectionspace % Some whitespace after the section
-%
-%%------------------------------------------------
-%
-%\subsection{La Martiniere for Boys}
-%
-%\location{Grad. May 2011 | Kolkata, India}
-%
-%\sectionspace % Some whitespace after the section
-
-%------------------------------------------------
-% Links
-%------------------------------------------------
-\sectionspace
-\subsection{Research Interests} 
-
-Deep Generative Models \\
-Bayesian Reinforcement Learning \\
- 
-\section{Links} 
-
-Github:// \href{https://github.com/LindaPetrini}{\bf LindaPetrini} \\
-LinkedIn:// \href{https://www.linkedin.com/in/petrinilinda}{\bf petrinilinda} \\
-
-%\sectionspace % Some whitespace after the section
-
-
-
-%\sectionspace
-
-%------------------------------------------------
-% Coursework
-%------------------------------------------------
-
-%\section{Coursework}
-%
-%\subsection{Graduate}
-%
-%Advanced Machine Learning \\
-%Open Source Software Engineering \\
-%Advanced Interactive Graphics \\
-%Compilers + Practicum \\
-%Cloud Computing
-%
-%\sectionspace % Some whitespace after the section
-%
-%%------------------------------------------------
-%
-%\subsection{Undergraduate}
-%
-%Information Retrieval \\
-%Operating Systems \\
-%Artificial Intelligence + Practicum \\
-%Functional Programming \\
-%Computer Graphics + Practicum \\
-%{\footnotesize \textit{\textbf{(Research Asst. \& Teaching Asst) }}} \\
-%Unix Tools and Scripting
-%
-%\sectionspace % Some whitespace after the section
-
-%------------------------------------------------
-% Skills
-%------------------------------------------------
-
-\section{Skills}
-
-\subsection{Programming}
-
-\location{Proficient:}
-Python \textbullet{} MATLAB \textbullet{} \LaTeX \\
-
-\location{Familiar:}
-C++ \textbullet{} Java
-
-\location{Scientific Computing:}
-PyTorch \textbullet nltk \textbullet SciPy \textbullet Numpy
-
-\location{Other:}
-git \textbullet Jupyter
-
-\sectionspace % Some whitespace after the section
-
-\subsection{Languages}
-
-\location{Native:} 
-Italian \\
-
-\location{Proficient:}
-English (IELTS C1) \textbullet{} Russian \\
-
-\sectionspace % Some whitespace after the section
-
-
-\section{Coursework}
-
-\subsection{graduate}
-Machine Learning I & II\\
-Natural Language Processing\\
-Computational Intelligence\\
-Information Retrieval\\
-Computer Vision\\
-Multi-Agent Systems\\
-Game Theory
-
-\sectionspace
-
-\subsection{undergraduate}
-Linear Algebra and Geometry\\
-Analysis\\
-Algebra\\ 
-Geometry\\
-Measure Theory\\
-Probability\\
-Numerical methods for ordinary differential equations\\
-Statistics
-
-%----------------------------------------------------------------------------------------
-
-\end{minipage} % The end of the left column
-\hfill
-%
-%----------------------------------------------------------------------------------------
-%	RIGHT COLUMN
-%----------------------------------------------------------------------------------------
-%
-\begin{minipage}[t]{0.66\textwidth} % The right column takes up 66% of the text width of the page
+\begin{minipage}[t]{0.33\textwidth}
 
 %------------------------------------------------
 % Education
@@ -194,134 +31,160 @@ Statistics
 
 \section{Education}
 
-\runsubsection{University of Amsterdam}
-\descript{| MSc Artificial Intelligence}
+\subsection{Mila / UdeM}
+\descript{PhD Student, Computer Science}
+\location{2021--2023 | Montreal, Canada}
+DL interpretability for scientific discovery in epigenomics.\\
+Supervisors: M.G. Bellemare, A. Courville.
 
-\location{Expected Sep 2017 – Jul 2019 | Amsterdam, Netherlands}
-\vspace{\topsep} % Hacky fix for awkward extra vertical space
+\sectionspace
+
+\subsection{University of Amsterdam}
+\descript{MSc Artificial Intelligence}
+\location{2017--2019 | Amsterdam, NL}
+Cum Laude.\\
+Thesis: Generalization in representation learning via zero-shot learning.
+
+\sectionspace
+
+\subsection{Univ. Milano-Bicocca}
+\descript{BSc Mathematics}
+\location{2014--2017 | Milan, Italy}
+
+\sectionspace
+
+%------------------------------------------------
+% Skills
+%------------------------------------------------
+
+\section{Skills}
+
+\subsection{AI \& Safety}
+LLM evaluation \textbullet{} Alignment research\\
+Red teaming \textbullet{} Interpretability\\
+Agentic systems
+
+\sectionspace
+
+\subsection{Programming}
+\location{Proficient:}
+Python \textbullet{} PyTorch \textbullet{} JAX\\
+\location{Tools:}
+Inspect framework \textbullet{} LLM APIs\\
+Docker \textbullet{} git \textbullet{} \LaTeX
+
+\sectionspace
+
+\subsection{Languages}
+Italian (native) \textbullet{} English (C1)\\
+Russian (proficient) \textbullet{} French (proficient)
+
+\sectionspace
+
+%------------------------------------------------
+% Service
+%------------------------------------------------
+
+\section{Service}
+
+Reviewer: NeurIPS, ICML, ICLR,\\
+AI for Social Good\\
+Mentor: AI4Good Lab (2019, 2020)\\
+Co-organiser: CVPR workshop on\\
+Ethical Considerations in Creative\\
+Applications of Computer Vision\\
+TA: Machine Learning I, UvA (2018)
+
+%----------------------------------------------------------------------------------------
+
+\end{minipage}
+\hfill
+%
+%----------------------------------------------------------------------------------------
+%	RIGHT COLUMN
+%----------------------------------------------------------------------------------------
+%
+\begin{minipage}[t]{0.66\textwidth}
+
+%------------------------------------------------
+% Experience
+%------------------------------------------------
+
+\section{Experience}
+
+\runsubsection{AI Safety Research \& Communication}
+\descript{| Freelance}
+\location{Sep 2023 -- Present | Remote}
+\vspace{\topsep}
 \begin{tightitemize}
-\item Honours Programme.
-\item Current Cum GPA: 3.89.
+\item \textbf{Anthropic}: Contributing author on safety publications including alignment faking (264 citations), SHADE-Arena (sabotage evaluation for LLM agents), constitutional classifiers, pretraining data filtering, and inverse scaling in test-time compute. Writing, figures, editing, research communication.
+\item \textbf{Palisade Research}: Tech journalist on frontier AI risks. Contributed to misalignment evaluation and self-replication assessment projects using the Inspect framework.
+\item \textbf{Foresight Institute}: Developed Secure AI Tech Tree, built research curation pipeline, managed social media, wrote workshop documentation.
+\item \textbf{Bezos Earth Fund}: AI and Climate report.
 \end{tightitemize}
 
-\sectionspace % Some whitespace after the section
+\sectionspace
 
-%------------------------------------------------
-
-\runsubsection{University of Milano-Bicocca}
-\descript{| BSc Mathematics}
-
-\location{Sep 2014 – Jul 2017 | Milan, Italy}
+\runsubsection{Google Brain}
+\descript{| Research Associate}
+\location{Sep 2021 -- Jan 2023 | Montreal, Canada}
 \begin{tightitemize}
-\item Graduation mark: 108/110. Cum GPA: 3.62.
-\item Thesis work: "The Hodgkin-Huxley Model: Modeling and Numerical Solutions in MATLAB".
-\item Student representative (2015-2017).
+\item Led team of 4 CS researchers and 4 epigenetics experts applying DL interpretability to epigenomics for scientific discovery.
+\item Led team of 4 developing representation learning method for set data based on quantiles.
 \end{tightitemize}
 
-\sectionspace % Some whitespace after the section
+\sectionspace
 
-%------------------------------------------------
-
-\runsubsection{Liceo Leonardo Da Vinci}
-\descript{| Scientific High School}
-
-\location{Sep 2009 – Jul 2014 | Gallarate, Italy}
+\runsubsection{Google Brain}
+\descript{| AI Residency}
+\location{Oct 2019 -- May 2021 | Montreal / Zurich}
 \begin{tightitemize}
-	\item Graduation mark: 100/100.
-	\item Run a lab to teach other students how to use Arduino. Took elective courses: Java, Cryptography.
-
+\item Investigated alternative Transformer losses using edit distance.
+\item Improved unsupervised normalization methods using Optimal Transport for genomic data.
 \end{tightitemize}
 
-\sectionspace % Some whitespace after the section
+\sectionspace
+
+\runsubsection{Mila}
+\descript{| Research Internship}
+\location{Jan -- Aug 2019 | Montreal, Canada}
+\begin{tightitemize}
+\item Designed experiments on the role of local information in zero-shot learning.
+\item Developed interpretability method based on mutual information (NeurIPS workshop).
+\end{tightitemize}
+
+\sectionspace
 
 %------------------------------------------------
-% Research
+% Publications
 %------------------------------------------------
 
-\section{Projects}
+\section{Selected Publications}
 
-\runsubsection{Semi-Supervised Leaning with a Vamp Prior}
-\descript{| Honours Project (2018, AMLab-Uva)}
+\subsection{First Author / Lead}
+\vspace{\topsep}
+\begin{tightitemize}
+\item \textbf{Locality and Compositionality in Zero-Shot Learning}, ICLR 2020
+\item \textbf{gradsim: Differentiable simulation for system identification and visuomotor control}, ICLR 2021
+\item \textbf{Mutual Information heatmaps as a tool for interpretability}, NeurIPS 2019 Workshop
+\item \textbf{Ethics and Creativity in Computer Vision}, 2021
+\end{tightitemize}
 
-Research project on the use of a Vamp Prior (Tomczak et al., 2017) for Variational Auto-Encoders, in the context of semi-supervised learning with deep generative models(Kingma et al., 2014). Supervision of Rianne van den Berg, AMLab (UvA).
-%\href{https://github.com/davide-belli/twitter-sentiment-analysis}{\bf Code}. %\href{https://drive.google.com/file/d/1lc4LsD1EB9YuhgFBXjOJwGOuPpviZUAn/view?usp=sharing}{\bf Paper}.
+\sectionspace
 
-\sectionspace % Some whitespace after the section
-
-%------------------------------------------------
-
-
-\runsubsection{Language Models for Twitter Sentiment Analysis}
-\descript{| Natural Language Processing Course (2017, UvA)}
-
-%\location{Jan 2014 – Present | Ithaca, NY}
-Sentiment prediction on tweets. The model uses LSTM, RAN, GRU, RNN networks. \href{https://github.com/davide-belli/twitter-sentiment-analysis}{\bf Code}. \href{https://drive.google.com/file/d/1lc4LsD1EB9YuhgFBXjOJwGOuPpviZUAn/view?usp=sharing}{\bf Paper}.
-
-\sectionspace % Some whitespace after the section
-
-%------------------------------------------------
-
-\runsubsection{A self-driving car for TORCS}
-\descript{| Computational Intelligence Course (2017, UvA)}
-
-Implementation of a controller for the car simulator TORCS, using Echo State Networks, NEAT and Particle Swarm Optimization. \href{https://github.com/Gabri95/NEAT_competition}{\bf Code}. \href{https://drive.google.com/file/d/16B28JfZg-WyhPj26YNI4CXV6YZNqat4K/view?usp=sharing}{\bf Paper}.
-
-\sectionspace % Some whitespace after the section
-
-
-%------------------------------------------------
-% Awards
-%------------------------------------------------
-
-\section{Awards} 
-\subsection{year - ranking}
-\begin{tabular}{rll}
-2014	 & 3/50 & Physics Competition "Valerio Filippini" \\
-2013     & 2/20 & National Math competition "Matematica senza Frontiere" \\
-2012     & National & International Math competition \\
- & &  "Campionati Internazionali di Giochi Matematici"
-\end{tabular}
-
-\sectionspace % Some whitespace after the section
-
-%------------------------------------------------
-% Societies
-%------------------------------------------------
-
-\section{Activities and Volunteering} 
-
-\begin{tabular}{rl}
-2017 &  Member of the VIA Master Committee \\
-     & (organization of educational events)\\
-2017 &  Member of the Dutch Nao Team (RoboCup)\\
-2014-2016 &  Secretary at Consulta Giovani Carnago \\
-  &(non-profit youth association)\\
-\end{tabular}
-
-\sectionspace % Some whitespace after the section
+\subsection{Contributing Author}
+\vspace{\topsep}
+\begin{tightitemize}
+\item \textbf{Alignment faking in large language models}, 2024
+\item \textbf{SHADE-Arena: Evaluating sabotage and monitoring in LLM agents}, 2025
+\item \textbf{Inverse scaling in test-time compute}, 2025
+\item \textbf{Enhancing model safety through pretraining data filtering}, 2025
+\item \textbf{Cost-effective constitutional classifiers via representation re-use}, 2025
+\item \textbf{Unsupervised elicitation of language models}, 2025
+\end{tightitemize}
 
 %----------------------------------------------------------------------------------------
 
-\end{minipage} % The end of the right column
-
-%----------------------------------------------------------------------------------------
-%	SECOND PAGE (EXAMPLE)
-%----------------------------------------------------------------------------------------
-
-%\newpage % Start a new page
-
-%\begin{minipage}[t]{0.33\textwidth} % The left column takes up 33% of the text width of the page
-
-%\section{Example Section}
-
-%\end{minipage} % The end of the left column
-%\hfill
-%\begin{minipage}[t]{0.66\textwidth} % The right column takes up 66% of the text width of the page
-
-%\section{Example Section 2}
-
-%\end{minipage} % The end of the right column
-
-%----------------------------------------------------------------------------------------
+\end{minipage}
 
 \end{document}
